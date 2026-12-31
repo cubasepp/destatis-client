@@ -10,7 +10,7 @@ It is not affiliated with or endorsed by Destatis.
 ## Installation
 
 ```ruby
-gem "destatis-client", github: "cubasepp/destatis-client"
+gem "destatis-client"
 ```
 
 ## Usage
